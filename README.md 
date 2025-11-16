@@ -1,0 +1,36 @@
+# 🚀 Startup Success Rate Prediction
+
+A complete end-to-end machine learning project using:
+
+- Python
+- Pandas + NumPy
+- Scikit-Learn
+- TensorFlow
+- TFLite
+- FastAPI backend
+- HTML/JS frontend dashboard
+
+---
+
+## 📁 Project Structure
+StartupsSuccess_RatePrediction/
+├── data/
+│ ├── raw.csv
+│ ├── train_data.csv
+│ └── test_data.csv
+├── model/
+│ ├── preprocessor.pkl
+│ ├── feature_order.json
+│ ├── num_stats.json
+│ ├── cat_lists.json
+│ ├── best_model.keras
+│ └── model.tflite
+├── src/
+│ ├── preprocess.py
+│ ├── train.py
+│ └── app.py
+├── static/
+│ ├── index.html
+│ ├── styles.css
+│ └── script.js
+└── README.md
